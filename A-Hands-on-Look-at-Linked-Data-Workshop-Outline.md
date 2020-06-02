@@ -1,5 +1,9 @@
 ## Workshop Outline
 
+[Full slide deck](https://docs.google.com/presentation/d/15hicubGxAEvRyDFufLUEOPvaBgreVqF5VQGpyj6zB2s/edit?usp=sharing) - This slide deck is broken down and recorded as separate modules below. 
+
+Attempts have been made to allow the slide deck to "stand alone" to accommodate different learning styles and accessibility needs. 
+
 ### Module 1: Introduction to the Workshop and RDF Data Model
 
 ### Module 2: Introduction to Turtle (Terse RDF Triple Language)
