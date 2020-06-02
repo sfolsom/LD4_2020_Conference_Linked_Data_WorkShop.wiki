@@ -1,0 +1,1 @@
+Welcome to the LD4_2020_Conference_Linked_Data_WorkShop wiki!
