@@ -27,9 +27,12 @@ Understanding of the Terse RDF Triple Language syntax (Turtle)
 #### Video https://youtu.be/7mj7BACRm1o
 
 #### Exercise
-Open any text editor. Using Turtle create both the most verbose and terse set of triples for the following information: “Steven is facilitating this workshop, and you and a colleague are participants.”
+Open any text editor. Using Turtle create both the most verbose and terse set of triples for the following information: “Steven is facilitating this workshop, and you and a colleague are participants.” 
+
+Possible approaches to this exercise can be found here: https://github.com/sfolsom/LD4_2020_Conference_Linked_Data_WorkShop/wiki/Turtle-Examples-for-Module-2
 
 Share your results via email, Slack, or during the workshop office hours.
+
 
 
 ***
