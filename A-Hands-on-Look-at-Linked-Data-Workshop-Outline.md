@@ -63,7 +63,7 @@ Introduction to the command line tool curl to perform content negotiation and ac
 #### Video https://youtu.be/yHik6OTBVU4
 
 #### Exercise
-Find your command-line terminal and go through the examples here: https://sites.tufts.edu/liam/2014/01/26/cur/
+Find your command-line terminal and go through the examples on pages 86-90 of the following pdf from the LiAM project: http://infomotions.com/sandbox/liam/tmp/guidebook.pdf 
 
 Share any questions/comments via email, Slack, or during the workshop office hours.
 
